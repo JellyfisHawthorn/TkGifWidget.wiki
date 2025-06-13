@@ -19,6 +19,7 @@ hover_func=None, play_end_func=None, loop=-1, master=None, **kwargs)
 - **kwargs：传入Frame控件的关键字参数。
 
 示例：
+
 csae_1.py：
 ```
 from tkinter import *
@@ -40,5 +41,10 @@ gif4.pack()
 
 root.mainloop()
 ```
+
+结果：
+
+[case_1.gif](https://github.com/JellyfisHawthorn/TkGifWidget/blob/main/docs/gif/case_1.gif)
+
 
 
