@@ -2,7 +2,7 @@
 
 > AnimatedGif类继承自tkinter.Frame类
 
-```
+```python3
 TkGifWidget.AnimatedGif(file_path=None, play_mode=CLICK, default_bg=None, bg_func=None, nogif_bg=None,
 hover_func=None, play_end_func=None, loop=-1, master=None, **kwargs)
 ```
@@ -21,7 +21,7 @@ hover_func=None, play_end_func=None, loop=-1, master=None, **kwargs)
 示例：
 
 [csae_1.py](https://github.com/JellyfisHawthorn/TkGifWidget/blob/main/docs/case/case_1.py)：
-```
+```python3
 from tkinter import *
 from TkGifWidget import *
 root = Tk()
