@@ -36,4 +36,4 @@ root.mainloop()
 
 Result:
 
-![case_4.gif](https://github.com/JellyfisHawthorn/TkGifWidget/blob/main/gif/case_4.gif)
+![case_4.gif](https://github.com/JellyfisHawthorn/TkGifWidget/blob/main/docs/gif/case_4.gif)
