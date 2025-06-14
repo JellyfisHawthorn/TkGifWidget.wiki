@@ -8,7 +8,7 @@ If the value is None (the default), or the play_mode is not hover, the function 
 
 Example:
 
-[case_2.py](https://github.com/JellyfisHawthorn/TkGifWidget/blob/main/docs/case/case_2.py)：
+[case_2.py](https://github.com/JellyfisHawthorn/TkGifWidget/blob/main/docs/case/case_2.py):
 ```python3
 from tkinter import *
 from TkGifWidget import *
