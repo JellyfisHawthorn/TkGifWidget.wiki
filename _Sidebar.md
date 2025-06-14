@@ -1,0 +1,15 @@
+# [[Home]]
+## [[English]]
+- [[Creating AnimatedGif widget]]
+- [[Clicking widget in hover mode executes the function]]
+- [[Preprocessed background image]]
+- [[Execute callback at the end of GIF playback]]
+- [[Modify the GIF, background image and playback mode after creating the widget.]]
+## [[简体中文]]
+- [[创建AnimatedGif控件]]
+- [[hover播放模式下点击控件执行函数]]
+- [[预处理背景图]]
+- [[在动图播放结束时回调处理]]
+- [[在创建控件后修改动图、背景图和播放模式]]
+
+
