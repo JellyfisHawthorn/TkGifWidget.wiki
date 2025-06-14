@@ -20,7 +20,7 @@ hover_func=None, play_end_func=None, loop=-1, master=None, **kwargs)
 
 示例：
 
-csae_1.py：
+[csae_1.py](https://github.com/JellyfisHawthorn/TkGifWidget/blob/main/docs/case/case_1.py)：
 ```
 from tkinter import *
 from TkGifWidget import *
