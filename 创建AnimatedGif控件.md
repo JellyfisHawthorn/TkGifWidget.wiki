@@ -44,7 +44,7 @@ root.mainloop()
 
 结果：
 
-[case_1.gif](https://github.com/JellyfisHawthorn/TkGifWidget/blob/main/docs/gif/case_1.gif)
+![case_1.gif](https://github.com/JellyfisHawthorn/TkGifWidget/blob/main/docs/gif/case_1.gif)
 
 
 
